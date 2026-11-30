@@ -18,9 +18,9 @@ minimal_mistakes_skin    : "air" # "air", "aqua", "contrast", "dark", "dirt", "n
 locale                   : "en-US"
 title                    : "Seungjun Lee"
 title_separator          : "-"
-subtitle                 : "Research Scientist, AI for Healthcare"
+subtitle                 : "Research Scientist · Medical AI"
 name                     : "Seungjun Lee"
-description              : "Research scientist working on deep generative models, anomaly detection, and multimodal foundation models for medical imaging."
+description              : "Research scientist building medical AI for real-world clinical workflows and patient outcomes."
 url                      : "https://seungjunlee96.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "seungjunlee96/seungjunlee96.github.io" # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
@@ -66,7 +66,7 @@ analytics:
 author:
   name             : "Seungjun Lee"
   avatar           : "/assets/images/about/profile.jpg"
-  bio              : "AI research engineer"
+  bio              : "Research Scientist"
   links:
     - label: "Email"
       icon: "fas fa-fw fa-envelope-square"

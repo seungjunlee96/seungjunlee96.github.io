@@ -139,3 +139,6 @@ coverage.xml
 
 # Pyre type checker
 .pyre/
+
+# 11-19: the public CV copy (no phone number) must be published
+!assets/CV_SeungjunLee.pdf
