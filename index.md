@@ -32,7 +32,7 @@ title: ""
 <div class="body">
 <div class="title">Collaborative Generalist–Specialist AI for Safe Worklist Deprioritization of <span class="nw">Non-contrast</span> Brain Computed Tomography</div>
 <div class="authors"><b>Seungjun Lee</b>, W.&nbsp;Paik, G.&nbsp;Kim, W.J.&nbsp;Chung, <span class="nw">G.-S.&nbsp;Hong</span>, <span class="nw">N.&nbsp;Kim</span></div>
-<div class="venue-row"><span class="venue"><i>npj Digital Medicine</i>, 2026 (in press)</span><span class="badge">First author</span></div>
+<div class="venue-row"><span class="venue"><i>npj Digital Medicine</i></span><span class="badge">First author</span></div>
 <div class="meta"><a class="btn-link" href="https://www.nature.com/articles/s41746-026-03447-y" target="_blank" rel="noopener">Paper</a><a class="btn-link" href="https://github.com/seungjunlee96/BrainCT-CLIP" target="_blank" rel="noopener">Code</a></div>
 </div>
 </div>
