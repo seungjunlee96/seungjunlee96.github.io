@@ -17,8 +17,8 @@ title: ""
 <a href="https://github.com/seungjunlee96" target="_blank" rel="noopener">GitHub</a>
 <a href="https://www.linkedin.com/in/seungjun-lee-3293a1185/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
-<p>I am a Research Scientist translating medical AI into clinical workflows and patient outcomes through safe AI-clinician collaboration, reliability across hospitals and diverse patient populations, and prospective evaluation in routine clinical care. My methodological interests include <b>multimodal foundation models</b>, <b>generative modeling</b>, and <b>unsupervised anomaly detection</b>.</p>
-<p>At Asan Medical Center, I designed a 3D vision-language brain CT foundation model for safe worklist deprioritization and am extending it to integrate structured electronic health records for automated report generation and clinical outcome prediction. Previously, I worked as a Research Scientist at DeepMetrics (intensive care time-to-event survival models forecasting 24-hour endotracheal intubation risk) and VUNO Inc. (3D latent flow-matching synthesis of amyloid and tau PET from structural MRI, plasma biomarkers, and <i>APOE</i> &epsilon;4; participated in engineering brain MRI preprocessing and segmentation pipelines for FDA-cleared <span class="nw">VUNO Med®-DeepBrain™</span>), and as a Machine Learning Engineer at MakinaRocks.</p>
+<p>I work on clinical and translational medical AI, focusing on <b>clinician–AI workflows and prospective evaluation</b>, <b>cross-hospital reliability and safe deferral</b>, and <b>multimodal foundation and generative models</b>.</p>
+<p>Over six years across <b>Asan Medical Center</b>, <b>DeepMetrics</b>, <b>VUNO Inc.</b>, and <b>MakinaRocks</b>, my work has spanned emergency brain CT triage, Alzheimer’s biological staging, intensive-care survival modeling, and production medical imaging pipelines.</p>
 </div>
 <img src="{{ '/assets/images/about/profile.jpg' | relative_url }}" alt="Seungjun Lee">
 </header>
