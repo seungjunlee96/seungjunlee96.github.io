@@ -17,8 +17,8 @@ title: ""
 <a href="https://github.com/seungjunlee96" target="_blank" rel="noopener">GitHub</a>
 <a href="https://www.linkedin.com/in/seungjun-lee-3293a1185/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
-<p>I am a Research Scientist at <b>Asan Medical Center</b> in Seoul, working on medical AI for clinical workflows and patient care. My research examines how 3D imaging and multimodal models behave across hospitals, how they collaborate with clinicians, and whether they improve clinical workflows in practice.</p>
-<p>Previously, I worked on intensive-care survival modeling at <b>DeepMetrics</b>, 3D brain MRI software and Alzheimer’s PET synthesis at <b>VUNO Inc.</b>, and industrial sensor modeling at <b>MakinaRocks</b>.</p>
+<p>I develop 3D imaging and multimodal AI models and study how they behave across hospitals, how they collaborate with clinicians, and whether they improve clinical workflows in practice.</p>
+<p>Before returning to <b>Asan Medical Center</b>, I worked on intensive-care survival modeling at <b>DeepMetrics</b>, 3D brain MRI software and Alzheimer’s PET synthesis at <b>VUNO Inc.</b>, and industrial sensor modeling at <b>MakinaRocks</b>.</p>
 </div>
 <img src="{{ '/assets/images/about/profile.jpg' | relative_url }}" alt="Seungjun Lee">
 </header>
