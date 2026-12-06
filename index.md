@@ -10,6 +10,7 @@ title: ""
 <p class="tagline">Medical AI for clinical workflows and patient outcomes</p>
 <div class="links">
 <a class="cv-pill" href="{{ '/assets/CV_SeungjunLee.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
+<a class="cv-pill" href="{{ '/assets/Portfolio_SeungjunLee.pdf' | relative_url }}" target="_blank" rel="noopener">Portfolio (PDF)</a>
 <a href="mailto:lsjj096@gmail.com">Email</a>
 <a href="https://scholar.google.com/citations?user=VfYHEWgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
 <a href="https://orcid.org/0000-0003-2688-5428" target="_blank" rel="noopener">ORCID</a>
