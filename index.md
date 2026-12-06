@@ -12,12 +12,12 @@ title: ""
 <a class="cv-pill" href="{{ '/assets/CV_SeungjunLee.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
 <a class="cv-pill" href="{{ '/assets/Portfolio_SeungjunLee.pdf' | relative_url }}" target="_blank" rel="noopener">Portfolio (PDF)</a>
 <a href="mailto:lsjj096@gmail.com">Email</a>
-<a href="https://scholar.google.com/citations?user=VfYHEWgAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+<a href="https://scholar.google.com/citations?user=VfYHEWgAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a>
 <a href="https://orcid.org/0000-0003-2688-5428" target="_blank" rel="noopener">ORCID</a>
 <a href="https://github.com/seungjunlee96" target="_blank" rel="noopener">GitHub</a>
 <a href="https://www.linkedin.com/in/seungjun-lee-3293a1185/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
-<p>I work on clinical and translational medical AI, focusing on <b>clinician–AI workflows and prospective evaluation</b>, <b>cross-hospital reliability and safe deferral</b>, and <b>multimodal foundation and generative models</b>.</p>
+<p>I work on clinical and translational medical AI, focusing on <b>clinician–AI workflows</b> and prospective evaluation, <b>cross-hospital reliability</b> and safe deferral, and <b>multimodal foundation and generative models</b>.</p>
 <p>Over six years across <b>Asan Medical Center</b>, <b>DeepMetrics</b>, <b>VUNO Inc.</b>, and <b>MakinaRocks</b>, my work has spanned emergency brain CT triage, Alzheimer’s biological staging, intensive-care survival modeling, and production medical imaging pipelines.</p>
 </div>
 <img src="{{ '/assets/images/about/profile.jpg' | relative_url }}" alt="Seungjun Lee">
@@ -34,6 +34,7 @@ title: ""
 <div class="title">Collaborative Generalist–Specialist AI for Safe Worklist Deprioritization of <span class="nw">Non-contrast</span> Brain Computed Tomography</div>
 <div class="authors"><b>Seungjun Lee</b>, W.&nbsp;Paik, G.&nbsp;Kim, W.J.&nbsp;Chung, <span class="nw">G.-S.&nbsp;Hong</span>, <span class="nw">N.&nbsp;Kim</span></div>
 <div class="venue-row"><span class="venue"><i>npj Digital Medicine</i></span><span class="badge">First author</span></div>
+<div class="tldr">Retained all 324 remarkable head CTs across two external hospitals (100% sensitivity) while safely deprioritizing 18% of scans.</div>
 <div class="meta"><a class="btn-link" href="https://www.nature.com/articles/s41746-026-03447-y" target="_blank" rel="noopener">Paper</a><a class="btn-link" href="https://github.com/seungjunlee96/BrainCT-CLIP" target="_blank" rel="noopener">Code</a></div>
 </div>
 </div>
@@ -54,6 +55,7 @@ title: ""
 <div class="title">Emergency Triage of Brain Computed Tomography via Anomaly Detection with a Deep Generative Model</div>
 <div class="authors"><b>Seungjun Lee</b>, B.&nbsp;Jeong, M.&nbsp;Kim, R.&nbsp;Jang, W.&nbsp;Paik, J.&nbsp;Kang, W.J.&nbsp;Chung, <span class="nw">G.-S.&nbsp;Hong</span>, <span class="nw">N.&nbsp;Kim</span></div>
 <div class="venue-row"><span class="venue"><i>Nature Communications</i>, 13(1):4251</span><span class="badge">First author</span></div>
+<div class="tldr">Cut median emergency head-CT turnaround fivefold (445 &rarr; 88.5 s) in a 1,795-scan randomized crossover reader study.</div>
 <div class="meta"><a class="btn-link" href="https://www.nature.com/articles/s41467-022-31808-0" target="_blank" rel="noopener">Paper</a><a class="btn-link" href="https://github.com/seungjunlee96/emergency-triage-of-brain-computed-tomography-via-anomaly-detection-with-a-deep-generative-model" target="_blank" rel="noopener">Code</a><span>PMID: 35869112</span><span class="meta-sep">·</span><span class="citation-count">34 citations</span></div>
 <div class="note"><b>21st Pfizer Medical Research Award</b> — Translational Research (awarded to PI; first author, 2023) · Technology transferred to <a href="https://www.corelinesoft.com/en/">Coreline Soft Co., Ltd.</a></div>
 </div>
@@ -107,6 +109,35 @@ title: ""
 </div>
 </div>
 
+<h2>Experience</h2>
+
+<div class="entry"><div class="what"><b>Research Scientist</b><div class="org"><span class="inst">Asan Medical Center</span> (Seoul, Korea) · 3D vision-language brain CT foundation models, EHR integration, and multicenter clinical workflow evaluation</div></div><div class="when">Oct 2026 – Present</div></div>
+<div class="entry"><div class="what"><b>Research Scientist, Healthcare AI</b><div class="org"><span class="inst">DeepMetrics</span> (intensive-care AI startup, Seoul) · Time-to-event survival models over continuous ICU physiological waveforms and EHR forecasting 24-hour endotracheal intubation risk</div></div><div class="when">Feb 2026 – Sep 2026</div></div>
+<div class="entry"><div class="what"><b>Research Scientist, BRAIN Team</b><div class="org"><span class="inst">VUNO Inc.†</span> (medical imaging AI, Seoul) · 3D latent flow-matching MRI-to-PET synthesis; co-authored iNPH 3D T1 MRI study (<i>AJNR</i>, 2025); participated in engineering brain MRI preprocessing and segmentation pipelines for FDA-cleared <span class="nw">VUNO Med®-DeepBrain™</span></div></div><div class="when">Apr 2024 – Feb 2026</div></div>
+<div class="entry"><div class="what"><b>Machine Learning Engineer</b><div class="org"><span class="inst">MakinaRocks†</span> (industrial AI, Seoul) · Self-supervised temporal representations for EV/industrial sensor streams &amp; real-time ONNX/TensorRT edge inference</div></div><div class="when">Jun 2022 – Mar 2024</div></div>
+<div class="entry"><div class="what"><b>Medical AI Researcher</b><div class="org"><span class="inst">Asan Medical Center</span> (Seoul, Korea) · Unsupervised generative anomaly detection for emergency brain CT triage &amp; randomized crossover reader study</div></div><div class="when">Mar 2020 – Jun 2022</div></div>
+<p class="footnote">† Completed Republic of Korea mandatory military service as Expert Research Personnel — a three-year research service at institutes designated by the Military Manpower Administration.</p>
+
+<h2>Education</h2>
+
+<div class="entry">
+<div class="what">
+<b>M.S. in Biomedical Engineering</b>
+<div class="org"><span class="inst">University of Ulsan College of Medicine, Asan Medical Center</span> · Advisor: <span class="nw">Prof. Namkug Kim</span></div>
+<div class="thesis">Thesis: Emergency Triage of Brain Computed Tomography via Anomaly Detection with a Deep Generative Model</div>
+</div>
+<div class="when">2020 – 2022</div>
+</div>
+
+<div class="entry">
+<div class="what">
+<b>B.S. in Naval Architecture and Ocean Engineering</b>
+<div class="org"><span class="inst">Seoul National University</span> · Minor in Mechanical Engineering</div>
+<div class="thesis">Thesis: Deep Learning on Radar Centric 3D Object Detection</div>
+</div>
+<div class="when">2015 – 2020</div>
+</div>
+
 <h2>Conference Presentations</h2>
 
 <div class="pub talk">
@@ -147,35 +178,6 @@ title: ""
 <div class="pub talk">
 <div class="title">Unsupervised Anomaly Detection on Brain CT with a Style-Based Generative Adversarial Network</div>
 <div class="venue">KoSAIM 2020 Autumn Conference, Seoul, Korea (online), Oct 23–24, 2020 · <span class="oral">Oral · Best Presentation Award</span></div>
-</div>
-
-<h2>Experience</h2>
-
-<div class="entry"><div class="what"><b>Research Scientist</b><div class="org"><span class="inst">Asan Medical Center</span> (Seoul, Korea) · 3D vision-language brain CT foundation models, EHR integration, and multicenter clinical workflow validation</div></div><div class="when">Oct 2026 – Present</div></div>
-<div class="entry"><div class="what"><b>Research Scientist, Healthcare AI</b><div class="org"><span class="inst">DeepMetrics</span> (intensive-care AI startup, Seoul) · Time-to-event survival models over continuous ICU physiological waveforms and EHR forecasting 24-hour endotracheal intubation risk</div></div><div class="when">Feb 2026 – Sep 2026</div></div>
-<div class="entry"><div class="what"><b>Research Scientist, BRAIN Team</b><div class="org"><span class="inst">VUNO Inc.†</span> (medical imaging AI, Seoul) · 3D latent flow-matching MRI-to-PET synthesis; co-authored iNPH 3D T1 MRI study (<i>AJNR</i>, 2025); participated in engineering brain MRI preprocessing and segmentation pipelines for FDA-cleared <span class="nw">VUNO Med®-DeepBrain™</span></div></div><div class="when">Apr 2024 – Feb 2026</div></div>
-<div class="entry"><div class="what"><b>Machine Learning Engineer</b><div class="org"><span class="inst">MakinaRocks†</span> (industrial AI, Seoul) · Self-supervised temporal representations for EV/industrial sensor streams &amp; real-time ONNX/TensorRT edge inference</div></div><div class="when">Jun 2022 – Mar 2024</div></div>
-<div class="entry"><div class="what"><b>Medical AI Researcher</b><div class="org"><span class="inst">Asan Medical Center</span> (Seoul, Korea) · Unsupervised generative anomaly detection for emergency brain CT triage &amp; randomized crossover reader study</div></div><div class="when">Mar 2020 – Jun 2022</div></div>
-<p class="footnote">† Completed Republic of Korea mandatory military service as Expert Research Personnel — a three-year research service at institutes designated by the Military Manpower Administration.</p>
-
-<h2>Education</h2>
-
-<div class="entry">
-<div class="what">
-<b>M.S. in Biomedical Engineering</b>
-<div class="org"><span class="inst">University of Ulsan College of Medicine, Asan Medical Center</span> · Advisor: <span class="nw">Prof. Namkug Kim</span></div>
-<div class="thesis">Thesis: Emergency Triage of Brain Computed Tomography via Anomaly Detection with a Deep Generative Model</div>
-</div>
-<div class="when">2020 – 2022</div>
-</div>
-
-<div class="entry">
-<div class="what">
-<b>B.S. in Naval Architecture and Ocean Engineering</b>
-<div class="org"><span class="inst">Seoul National University</span> · Minor in Mechanical Engineering</div>
-<div class="thesis">Thesis: Deep Learning on Radar Centric 3D Object Detection</div>
-</div>
-<div class="when">2015 – 2020</div>
 </div>
 
 <h2>Awards &amp; Honors</h2>
