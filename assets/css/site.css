@@ -95,7 +95,6 @@ p { margin: 0 0 12px; }
 }
 .pub .venue { color: var(--text); font-weight: 500; }
 .pub.coauthor .venue { color: var(--text-2); font-weight: 400; }
-.pub .tldr { font-size: 0.86rem; line-height: 1.48; color: var(--text-2); margin-top: 5px; text-wrap: pretty; }
 .pub .meta {
   display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px;
   font-size: 0.82rem; color: var(--muted); margin-top: 7px;

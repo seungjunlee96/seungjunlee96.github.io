@@ -7,7 +7,7 @@ title: ""
 <div class="intro">
 <h1>Seungjun Lee</h1>
 <p class="role">Research Scientist · Asan Medical Center</p>
-<p class="tagline">Medical AI for clinical workflows and patient outcomes</p>
+<p class="tagline">Medical AI for clinical workflows and patient care</p>
 <div class="links">
 <a class="cv-pill" href="{{ '/assets/CV_SeungjunLee.pdf' | relative_url }}" target="_blank" rel="noopener">CV (PDF)</a>
 <a class="cv-pill" href="{{ '/assets/Portfolio_SeungjunLee.pdf' | relative_url }}" target="_blank" rel="noopener">Portfolio (PDF)</a>
@@ -17,8 +17,8 @@ title: ""
 <a href="https://github.com/seungjunlee96" target="_blank" rel="noopener">GitHub</a>
 <a href="https://www.linkedin.com/in/seungjun-lee-3293a1185/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
-<p>I work on clinical and translational medical AI, focusing on <b>clinician–AI workflows</b> and prospective evaluation, <b>cross-hospital reliability</b> and safe deferral, and <b>multimodal foundation and generative models</b>.</p>
-<p>Over six years across <b>Asan Medical Center</b>, <b>DeepMetrics</b>, <b>VUNO Inc.</b>, and <b>MakinaRocks</b>, my work has spanned emergency brain CT triage, Alzheimer’s biological staging, intensive-care survival modeling, and production medical imaging pipelines.</p>
+<p>I am a Research Scientist at <b>Asan Medical Center</b> in Seoul, working on medical AI for clinical workflows and patient care. My research examines how 3D imaging and multimodal models behave across hospitals, how they collaborate with clinicians, and whether they improve clinical workflows in practice.</p>
+<p>Previously, I worked on intensive-care survival modeling at <b>DeepMetrics</b>, 3D brain MRI software and Alzheimer’s PET synthesis at <b>VUNO Inc.</b>, and industrial sensor modeling at <b>MakinaRocks</b>.</p>
 </div>
 <img src="{{ '/assets/images/about/profile.jpg' | relative_url }}" alt="Seungjun Lee">
 </header>
@@ -34,7 +34,6 @@ title: ""
 <div class="title">Collaborative Generalist–Specialist AI for Safe Worklist Deprioritization of <span class="nw">Non-contrast</span> Brain Computed Tomography</div>
 <div class="authors"><b>Seungjun Lee</b>, W.&nbsp;Paik, G.&nbsp;Kim, W.J.&nbsp;Chung, <span class="nw">G.-S.&nbsp;Hong</span>, <span class="nw">N.&nbsp;Kim</span></div>
 <div class="venue-row"><span class="venue"><i>npj Digital Medicine</i></span><span class="badge">First author</span></div>
-<div class="tldr">Retained all 324 remarkable head CTs across two external hospitals (100% sensitivity) while safely deprioritizing 18% of scans.</div>
 <div class="meta"><a class="btn-link" href="https://www.nature.com/articles/s41746-026-03447-y" target="_blank" rel="noopener">Paper</a><a class="btn-link" href="https://github.com/seungjunlee96/BrainCT-CLIP" target="_blank" rel="noopener">Code</a></div>
 </div>
 </div>
@@ -55,7 +54,6 @@ title: ""
 <div class="title">Emergency Triage of Brain Computed Tomography via Anomaly Detection with a Deep Generative Model</div>
 <div class="authors"><b>Seungjun Lee</b>, B.&nbsp;Jeong, M.&nbsp;Kim, R.&nbsp;Jang, W.&nbsp;Paik, J.&nbsp;Kang, W.J.&nbsp;Chung, <span class="nw">G.-S.&nbsp;Hong</span>, <span class="nw">N.&nbsp;Kim</span></div>
 <div class="venue-row"><span class="venue"><i>Nature Communications</i>, 13(1):4251</span><span class="badge">First author</span></div>
-<div class="tldr">Cut median emergency head-CT turnaround fivefold (445 &rarr; 88.5 s) in a 1,795-scan randomized crossover reader study.</div>
 <div class="meta"><a class="btn-link" href="https://www.nature.com/articles/s41467-022-31808-0" target="_blank" rel="noopener">Paper</a><a class="btn-link" href="https://github.com/seungjunlee96/emergency-triage-of-brain-computed-tomography-via-anomaly-detection-with-a-deep-generative-model" target="_blank" rel="noopener">Code</a><span>PMID: 35869112</span><span class="meta-sep">·</span><span class="citation-count">34 citations</span></div>
 <div class="note"><b>21st Pfizer Medical Research Award</b> — Translational Research (awarded to PI; first author, 2023) · Technology transferred to <a href="https://www.corelinesoft.com/en/">Coreline Soft Co., Ltd.</a></div>
 </div>
