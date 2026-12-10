@@ -88,7 +88,7 @@ title: ""
 <div class="body">
 <div class="title">Estimating the PET-Based Biological Stage of Alzheimer's Disease by Synthesizing Amyloid and Tau PET from MRI, Plasma, and Clinical Data</div>
 <div class="authors"><b>Seungjun Lee</b>, D.&nbsp;Tosun, S.&nbsp;Kim, N.&nbsp;Kim, H.Y.&nbsp;Rhee, C.&nbsp;Kim, M.W.&nbsp;Weiner, S.&nbsp;Joo, <span class="nw">G.-H.&nbsp;Jahng</span></div>
-<div class="venue-row"><span class="venue">Submitted to <i>Alzheimer's &amp; Dementia</i></span><span class="badge">First author</span></div>
+<div class="venue-row"><span class="venue">Manuscript under revision, 2026</span><span class="badge">First author</span></div>
 </div>
 </div>
 </div>
